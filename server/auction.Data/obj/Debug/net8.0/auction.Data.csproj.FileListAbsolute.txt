@@ -1,0 +1,5 @@
+D:\Ayala Braverman\server\auction.Data\obj\Debug\net8.0\auction.Data.csproj.AssemblyReference.cache
+D:\Ayala Braverman\server\auction.Data\obj\Debug\net8.0\auction.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ayala Braverman\server\auction.Data\obj\Debug\net8.0\auction.Data.AssemblyInfoInputs.cache
+D:\Ayala Braverman\server\auction.Data\obj\Debug\net8.0\auction.Data.AssemblyInfo.cs
+D:\Ayala Braverman\server\auction.Data\obj\Debug\net8.0\auction.Data.csproj.CoreCompileInputs.cache
